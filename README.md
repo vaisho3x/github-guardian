@@ -160,6 +160,4 @@ Vaishnavi Naidu
 
 GitHub: https://github.com/vaisho3x
 
-## License
 
-License pending selection.
