@@ -95,18 +95,17 @@ from the project you want to analyse.
 
 ## Available Skills
 
-| Command | Description |
-|---|---|
-| `/github-guardian:repo-audit``or``/repo-audit` | Repository architecture and maintainability |
-| `/github-guardian:code-review``or``/code-review` | Code correctness and quality |
-| `/github-guardian:security-scan``or``/security-scan` | Defensive security analysis |
-| `/github-guardian:optimize``or``/optimize` | Performance optimization |
-| `/github-guardian:document``or``/document`| Documentation generation |
-| `/github-guardian:test-gen``or``/test-gen` | Test generation |
-| `/github-guardian:pr-review``or``/pr-review`| Pull request analysis |
-| `/github-guardian:contribute``or``/contribute` | Open-source contributions |
-| `/github-guardian:devops-audit``or``/devops-audit` | Dependency and DevOps analysis |
-
+| Plugin Command | Standalone Skill Command | Description |
+|---|---|---|
+| `/github-guardian:repo-audit` | `/repo-audit` | Repository architecture and maintainability |
+| `/github-guardian:code-review` | `/code-review` | Code correctness and quality |
+| `/github-guardian:security-scan` | `/security-scan` | Defensive security analysis |
+| `/github-guardian:optimize` | `/optimize` | Performance optimization |
+| `/github-guardian:document` | `/document` | Documentation generation |
+| `/github-guardian:test-gen` | `/test-gen` | Unit and integration test generation |
+| `/github-guardian:pr-review` | `/pr-review` | Pull request analysis |
+| `/github-guardian:contribute` | `/contribute` | Open-source contribution assistance |
+| `/github-guardian:devops-audit` | `/devops-audit` | Dependency and DevOps analysis |
 ## Requirements
 
 - A compatible Claude environment
