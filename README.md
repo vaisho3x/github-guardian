@@ -174,7 +174,7 @@ After installation, supported skills appear directly in Claude's slash command m
 The screenshot below demonstrates the discovery of the `/optimize` skill.
 
 <p align="center">
-  <img src="assets/skill-preview.png" alt="GitHub Guardian skill discovery in Claude" width="150">
+  <img src="assets/skill-preview.png" alt="GitHub Guardian skill discovery in Claude" width="250">
 </p>
 
 <p align="center">
@@ -201,7 +201,7 @@ The demonstration evaluated:
 - Evidence-based optimisation suggestions
 
 <p align="center">
-  <img src="assets/performance-audit.png" alt="GitHub Guardian performance optimisation report" width="150">
+  <img src="assets/performance-audit.png" alt="GitHub Guardian performance optimisation report" width="350">
 </p>
 
 <p align="center">
